@@ -1,0 +1,11 @@
+{
+  "name": "the-workshop-inventory",
+  "version": "1.0.0",
+  "description": "THE WORKSHOP - Sistem Inventaris (demo tugas project, static app)",
+  "private": true,
+  "scripts": {
+    "start": "npx serve public",
+    "dev": "npx serve public"
+  },
+  "license": "MIT"
+}
